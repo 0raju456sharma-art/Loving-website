@@ -1,0 +1,61 @@
+/* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffeef8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #d63e74;
+  font-size: 3em;
+  margin: 20px 0;
+}
+
+button {
+  background-color: #d63e74;
+  color: white;
+  font-size: 1.2em;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff6b93;
+}
+
+footer {
+  font-size: 1.5em;
+  color: #d63e74;
+  margin-top: 20px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+#kissMessage {
+  color: #d63e74;
+  font-size: 1.2em;
+  margin-top: 20px;
+}
+
+
+
